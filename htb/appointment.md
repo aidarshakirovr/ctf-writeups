@@ -48,7 +48,11 @@ SELECT * FROM users WHERE username = 'admin' or '1'='1' AND password = 'a';
 
 ## 4. Флаг
 
-После успешного входа на странице появляется флаг — строка из 32 hex-символов.
+После обхода логина SQL-инъекцией на странице выводится:
+
+```text
+Congratulations! Your flag is: e3d0796d002a446c0e622226f42e9672
+```
 
 ## 5. Как обнаружить (Detection)
 
