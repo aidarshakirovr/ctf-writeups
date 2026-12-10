@@ -12,6 +12,15 @@
 | Sequel | Very Easy | Linux | MariaDB с root без пароля, доступной из сети | [htb/sequel.md](htb/sequel.md) |
 | Responder | Very Easy | Windows | RFI → перехват NTLMv2 → подбор пароля → WinRM | [htb/responder.md](htb/responder.md) |
 
+## TryHackMe
+
+| Трек | Прогресс | Статус | Трекинг |
+|------|----------|--------|---------|
+| Вводные комнаты | 3 комнаты: Offensive Security Intro, Security Analyst Intro, Introduction to SIEM | пройдено | [tryhackme/advent-of-cyber-2026.md](tryhackme/advent-of-cyber-2026.md) |
+| Advent of Cyber 2026 | Warmup + 10/24 дней | в процессе | [tryhackme/advent-of-cyber-2026.md](tryhackme/advent-of-cyber-2026.md) |
+
+Трекинг без флагов и решений: публичные названия комнат и практический фокус с позиции защиты.
+
 ## Структура разбора
 
 1. Краткое описание машины
