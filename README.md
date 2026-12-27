@@ -17,7 +17,8 @@
 | Трек | Прогресс | Статус | Трекинг |
 |------|----------|--------|---------|
 | Вводные комнаты | 3 комнаты: Offensive Security Intro, Security Analyst Intro, Introduction to SIEM | пройдено | [tryhackme/advent-of-cyber-2026.md](tryhackme/advent-of-cyber-2026.md) |
-| Advent of Cyber 2026 | Warmup + 10/24 дней | в процессе | [tryhackme/advent-of-cyber-2026.md](tryhackme/advent-of-cyber-2026.md) |
+| Advent of Cyber 2026 | Warmup + 24/24 дней | завершён | [tryhackme/advent-of-cyber-2026.md](tryhackme/advent-of-cyber-2026.md) |
+| Sidequests 2026 | 3 комнаты: SQ1: The Unwinnable Game, SQ2: Box Office, SQ3: Doctors Orders | пройдено | [tryhackme/advent-of-cyber-2026.md](tryhackme/advent-of-cyber-2026.md) |
 
 Трекинг без флагов и решений: публичные названия комнат и практический фокус с позиции защиты.
 
